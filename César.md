@@ -3,4 +3,4 @@ No caso de o utilizador escolher o número 3:
 
 ![cesar](https://miro.medium.com/proxy/0*tuogeHoQ53SQACY-.png)
 
-Exemplo: ESCUTA = HVFXWD
+**Exemplo**: ESCUTA = **HVFXWD**
