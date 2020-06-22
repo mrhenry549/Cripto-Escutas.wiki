@@ -3,4 +3,4 @@ Se, por exemplo, a chave do c√≥digo for 12, podemos fazer uma tabela de convers√
 
 ![alfabeto numeral](https://i.imgur.com/afkTbaJ.png)
 
-**Exemplo**: ESCUTEIRO: **16 30 14 32 31 16 20 29 26**
+**Exemplo**: ESCUTEIRO = **16 30 14 32 31 16 20 29 26**
