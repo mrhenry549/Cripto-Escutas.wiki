@@ -5,4 +5,5 @@ Construímos a tabela:
 ![metades](https://i.imgur.com/VaSodaK.png)
 
 Agora escrevemos a mensagem codificada lendo primeiro a primeira linha e depois a segunda linha:
+
 CHAMAR O SOCORRISTA = **CAAOOORSA HMRSCRIT**
