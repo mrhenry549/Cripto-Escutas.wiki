@@ -8,7 +8,7 @@ Por exemplo, para a letra P, começamos pela vogal anterior que é o O (IIII). O
 
 ![chines 12](https://i.imgur.com/YF4m8Ya.png)
 
-Exemplo: ESCUTA
+**Exemplo**: ESCUTA
 
 ![chines 13](https://i.imgur.com/CqlqZRo.png)
 
