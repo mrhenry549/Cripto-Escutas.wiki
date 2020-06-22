@@ -3,4 +3,4 @@ Por exemplo, a diferença entre a letra S e a letra W é que esta possui um pont
 
 ![angular cifra](https://i.imgur.com/PUy5GR0.png)
 
-Exemplo: ESCUTISMO = ![angular mensagem](https://i.imgur.com/9uFYtdi.png)
+**Exemplo**: ESCUTISMO = ![angular mensagem](https://i.imgur.com/9uFYtdi.png)
