@@ -70,7 +70,7 @@ Após a execução dos passos anteriores, é possível selecionar o botão “En
 O Ecrã Resultado tem por objetivo primário a visualização da mensagem cifrada, tal com a partilha da mesma.
 Ao selecionar o botão “Encriptar/Desencriptar” é apresentado o ecrã abaixo, possibilitando assim o resultado da cifragem ou decifragem da mensagem.
 
-![Res1](https://i.imgur.com/ZJwa3N5.png)
+![Res1](https://i.imgur.com/A4vUEWn.png)
 
 Esta aplicação permite o envio das mensagens cifradas através de outras aplicações. As mensagens cifradas podem ser partilhadas ao carregar no botão “Partilhar”.
 Ao carregar nesse botão aparecerá um pedido por parte do sistema operativo para permitir a aplicação aceder à memória do dispositivo Android. Isto acontece porque é preciso guardar a imagem de resultado em memória antes de poder partilhar a mensagem.
