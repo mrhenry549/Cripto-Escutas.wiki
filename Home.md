@@ -4,7 +4,11 @@
 
 ## Manual de Instalação
 
-Este manual de instalação tem por objetivo mostrar os procedimentos necessários para a instalação e execução da aplicação.
+Este manual de instalação tem por objetivo mostrar os procedimentos necessários para a instalação e execução da aplicação. Esta aplicação pode ser executada tanto num computador através de um emulador, como num dispositivo móvel.
+
+### Execução num emulador
+
+### Execução num dispositivo Android
 
 Para fazer o download da aplicação, esta está disponibilizada na página de releases do GitHub da mesma.
 
@@ -14,5 +18,4 @@ No processo de instalação da aplicação, é provável que o dispositivo onde 
 
 ## Manual de Utilizador
 
-Este manual de utilizador tem por objetivo a introdução à aplicação. Para isso, a informação será organizada de forma a facilitar a utilização desta
-ferramenta. De seguida apresentamos a hierarquia dos menus e todas as suas funcionalidades, adotando uma sequência temporal, isto é, apresentamos cada parte do nosso programa pela ordem que será apresentada aquando da utilização do mesmo.
+Este manual de utilizador tem por objetivo a introdução à aplicação. Para isso, a informação será organizada de forma a facilitar a utilização desta ferramenta. De seguida apresentamos a hierarquia dos menus e todas as suas funcionalidades, adotando uma sequência temporal, isto é, apresentamos cada parte do nosso programa pela ordem que será apresentada aquando da utilização do mesmo.
