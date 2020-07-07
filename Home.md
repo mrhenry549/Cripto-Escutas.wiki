@@ -8,6 +8,8 @@ Este manual de instalação tem por objetivo mostrar os procedimentos necessári
 
 ### Execução num emulador
 
+[Link para a emulação](https://appetize.io/app/e5wm903mg46dbwjxcnbqk3aeaw)
+
 ### Execução num dispositivo Android
 
 Para fazer o download da aplicação, esta está disponibilizada na página de releases do GitHub da mesma.
