@@ -16,7 +16,7 @@ Para executar a aplicação através de um emulador, este está hospedado no ser
 
 Para fazer o download da aplicação, esta está disponibilizada na página de releases do GitHub da mesma.
 
-![releases](https://i.imgur.com/RZX4x7e.png)
+![releases](https://i.imgur.com/P0mfrNE.png)
 
 No processo de instalação da aplicação, é provável que o dispositivo onde estiver a correr o ficheiro lhe mostre uma mensagem para permitir a instalação de aplicações de fontes desconhecidas. Isto deve-se ao facto de não estar a instalar a aplicação a partir da Google Play Store e o sistema tenta prevenir esse mesmo ato. No entanto, é recomendado a permitir a instalação.
 
