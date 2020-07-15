@@ -63,6 +63,7 @@ Este caso só acontece para um conjunto determinado de cifras. As cifras que apr
 * Horizontal;
 * Transposto;
 * Vertical.
+
 Para adicionar uma password é necessário selecionar o campo “Password …”, sendo disponibilizado o teclado para o que possa fazer.
 
 ![Men5](https://i.imgur.com/j2chN3t.png)
