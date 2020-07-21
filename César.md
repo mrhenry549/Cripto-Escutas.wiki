@@ -8,6 +8,6 @@ No caso de o utilizador escolher o número 3:
 Tipo de caractere | Permissão
 --------- | ---------
 Alfabeto | ✅
-Acentos | ❌
-Números | ❌
-Pontuação | ❌
+Acentos | ✅
+Números | ✅
+Pontuação | ✅
