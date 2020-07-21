@@ -10,6 +10,8 @@ Este manual de instalação tem por objetivo mostrar os procedimentos necessári
 
 Para executar a aplicação através de um emulador, este está hospedado no serviço do Appetize: [Link para a emulação](https://appetize.io/app/e5wm903mg46dbwjxcnbqk3aeaw)
 
+ATENÇÃO!!! Este emulador não faz uma conversão precisa das mensagens, pelo que é recomendável instalar a aplicação num dispositivo ou numa máquina virtual para tirar maior partido da mesma.
+
 ![appetize](https://i.imgur.com/sn0vx1T.png)
 
 ### Execução num dispositivo Android
