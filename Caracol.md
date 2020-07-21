@@ -10,3 +10,10 @@ As letras são dispostas em caracol, no sentido contrário aos ponteiros do rel�
 A mensagem codificada é, então, obtida lendo normalmente na horizontal: **AIROAOCOARITACLJENMOKMUUPMFOGJAMENTO**
 
 Para decifrar, contamos quantas letras têm a mensagem, e achamos a raiz quadrada, para sabermos quantas letras de largura tem a tabela. A seguir, dispomos as letras na tabela, e depois lemos em caracol.
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
