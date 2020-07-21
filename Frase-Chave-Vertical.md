@@ -13,3 +13,11 @@ De seguida preenchemos a linha por baixo com as restantes letras do alfabeto, re
 ![chave ve 3](https://i.imgur.com/JLs1vOs.png)
 
 As letras de cima correspondem às letras de baixo e vice-versa, ou seja: S=H; E=I; M=J; etc...
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
