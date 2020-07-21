@@ -7,3 +7,11 @@ Construímos a tabela:
 Agora escrevemos a mensagem codificada lendo primeiro a primeira linha e depois a segunda linha:
 
 CHAMAR O SOCORRISTA = **CAAOOORSA HMRSCRIT**
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ✅
+Números | ❌
+Pontuação | ❌
