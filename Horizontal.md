@@ -8,3 +8,11 @@ Para codificar, vamos lendo na horizontal, normalmente.
 ESCUTEIRO SEMPRE ALERTA = **UCSERIETOR PMESER RELAAT**
 
 Para descodificar, sabendo qual é a chave, dispomos as letras na horizontal, de cima para baixo, de modo a que, em cada palavra, fiquem 4 letras por cada linha.
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ✅
+Números | ✅
+Pontuação | ❌
