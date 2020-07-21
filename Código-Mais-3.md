@@ -8,6 +8,6 @@ Assim, A=D, B=E, C=F, ect…
 Tipo de caractere | Permissão
 --------- | ---------
 Alfabeto | ✅
-Acentos | ❌
-Números | ❌
-Pontuação | ❌
+Acentos | ✅
+Números | ✅
+Pontuação | ✅
