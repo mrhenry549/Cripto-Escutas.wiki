@@ -15,3 +15,10 @@ Para descodificar, sabendo qual é a chave, dispomos as letras na horizontal, de
 ![vert 2](https://i.imgur.com/BKEZMV5.png)
 
 A palavra codificada ficaria assim: **BERARASO**
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ✅
+Números | ✅
+Pontuação | ❌
