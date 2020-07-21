@@ -4,4 +4,9 @@ Esta cifra é obtida a partir da inversão do alfabeto normal. Para uma visualiz
 
 **Exemplo**: ESCUTEIRO = **VHXFGVRIL**
 
-**Tipo de mensagem aceite**: só pode conter as letras do alfabeto sem acentos
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
