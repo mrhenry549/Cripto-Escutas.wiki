@@ -4,3 +4,10 @@
 
 Assim, A = B4; T=E2; C=D4; etc.
 **Exemplo**: CHAMAR A JOANA = **D4 D5 B4 C1 B4 C2 B4 ... E1 B4 D1 B4**
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
