@@ -15,3 +15,11 @@ De seguida preenchemos a linha por baixo com as restantes letras do alfabeto, re
 O alfabeto começa pela primeira linha, da esquerda para a direita, e acaba ao fim da segunda linha:
 
 **Na primeira linha**: A=S; B=E; C=M; D=P; etc... **Na segunda linha**: N=H; O=I; P=J; etc...
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
