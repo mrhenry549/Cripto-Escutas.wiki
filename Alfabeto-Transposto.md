@@ -4,3 +4,10 @@ Nesta cifra, é necessária uma chave que irá ser uma letra escolhida pelo util
 ![alfabeto transposto](https://i.imgur.com/v6aMnKr.png)
 
 **Exemplo**: ESCUTEIRO = **ZNXPOZDMJ**
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
