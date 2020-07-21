@@ -9,3 +9,10 @@ Por exemplo, para a letra P, começamos pela vogal anterior que é o O (IIII). O
 ![chines 22](https://i.imgur.com/y5ryYRl.png)
 
 ESCUTA = ![chines 23](https://i.imgur.com/9nbJo4H.png)
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
