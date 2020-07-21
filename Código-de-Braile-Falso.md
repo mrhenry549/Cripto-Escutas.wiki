@@ -5,3 +5,10 @@ O Código Braille Falso é obtido do seguinte modo: distribuem-se as letras do a
 Na 1ª linha o número de pontos corresponde ao nº do quadrado onde está a letra, na 2ª linha corresponde ao nº da linha onde está a letra nesse quadrado e na 3ª ao nº da coluna.
 
 ![braile 2](https://i.imgur.com/3fQopNw.png)
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
