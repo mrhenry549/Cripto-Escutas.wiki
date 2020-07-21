@@ -3,3 +3,11 @@ O código Data é obtido a partir de uma tabela em que na coluna mais à esquerd
 ![data](https://i.imgur.com/PDfYGp4.png)
 
 **Exemplos**: ALERTA = **11 92 15 98 90 11**
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
