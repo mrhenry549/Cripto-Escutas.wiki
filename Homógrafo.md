@@ -3,3 +3,11 @@ O alfabeto homográfico é um sistema internacional de transmissão de mensagens
 ![homografo 1](https://i.imgur.com/rqqsbT3.png)
 
 **Exemplo**: ESCUTEIRO = ![homografo 2](https://i.imgur.com/bX417XJ.png)
+
+
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ❌
+Pontuação | ❌
