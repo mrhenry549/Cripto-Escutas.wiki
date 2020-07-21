@@ -3,3 +3,5 @@ Esta cifra é obtida a partir da inversão do alfabeto normal. Para uma visualiz
 ![alfabeto invertido](https://i.imgur.com/togcwpu.png)
 
 **Exemplo**: ESCUTEIRO = **VHXFGVRIL**
+
+**Tipo de mensagem aceite**: só pode conter as letras do alfabeto sem acentos
