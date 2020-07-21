@@ -8,6 +8,13 @@ A Tabela seguinte mostra o código morse correspondente ao abecedário, números
 
 **EXEMPLO**: ESCUTA = **. ... -.-. ..- - .-**
 
+Tipo de caractere | Permissão
+--------- | ---------
+Alfabeto | ✅
+Acentos | ❌
+Números | ✅
+Pontuação | ✅
+
 # Nós
 
 Uma das formas de usar o código morse é com nós numa espia. Usa-se um nó simples para representar um ponto e um nó de oito para representar um traço.
